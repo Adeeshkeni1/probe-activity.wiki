@@ -1,14 +1,13 @@
 Welcome to probe activity
 
-Varun navli 
-
+Name:Varun navli 
 Address: vidyanagar ,Hubli
 Hobby: chess player
 
-Veeresh M g
+ Name:Veeresh M g
 Address :revenue colony,rajnagar,hubli
 Hobby:clycling
 
-Mohammad roshan
+Name:Mohammad roshan
 Address : Koppal,police qautars ,opp traffic police station, hubli
 Hobby: listening to music,sports
