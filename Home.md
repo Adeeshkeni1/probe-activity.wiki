@@ -4,7 +4,7 @@ Name:Varun navli
 Address: vidyanagar ,Hubli
 Hobby: chess player
 
- Name:Veeresh M g
+Name:Veeresh M g
 Address :revenue colony,rajnagar,hubli
 Hobby:clycling
 
